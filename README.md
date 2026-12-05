@@ -29,8 +29,6 @@
 
 Built by Charles Bonetti. Published by ASV Labs. Signed with Developer ID, notarized by Apple, and stapled so Gatekeeper accepts it.
 
-Booth 1.0.1 posts a notification when a newer release is published. It does not install the update by itself.
-
 <p align="center">
   <img src="docs/images/widget.png" alt="Booth desktop widget, with playback controls and a progress bar">
 </p>
@@ -51,17 +49,17 @@ Booth 1.0.1 posts a notification when a newer release is published. It does not 
 
 Apple silicon. macOS 15 or later.
 
-1. Download `Booth-1.0.1-arm64.dmg` from the [latest release](https://github.com/ASV-Labs/booth/releases/latest).
-2. Check the file. The same digest is in [CHECKSUMS.txt](CHECKSUMS.txt):
+1. Download the `.dmg` from the [latest release](https://github.com/ASV-Labs/booth/releases/latest).
+2. Check the file against [CHECKSUMS.txt](CHECKSUMS.txt). In the folder you downloaded it to:
 
    ```sh
-   echo "7d66691991f06aed430fa4005bae767bed0ee9628a6371468dc76980559d3eba  Booth-1.0.1-arm64.dmg" | shasum -a 256 -c -
+   curl -fsSL https://raw.githubusercontent.com/ASV-Labs/booth/main/CHECKSUMS.txt | shasum -a 256 -c --ignore-missing
    ```
 
 3. Open the disk image and drag **Booth** to **Applications**.
-4. Open **Booth**. Leave Gatekeeper on. This build is signed with Developer ID Application: CHARLES B BONETTI (6KZQK3A2B3), notarized by Apple, and stapled.
+4. Open **Booth**. Leave Gatekeeper on. Every build is signed with Developer ID Application: CHARLES B BONETTI (6KZQK3A2B3), notarized by Apple, and stapled.
 
-The disk image and the app inside it both verify as Notarized Developer ID. The app is signed with the hardened runtime.
+Nothing else needs to be installed. Booth ships its own audio resolver.
 
 ## Updates
 
@@ -83,7 +81,7 @@ Booth is not open source. This repository publishes the official disk image and 
 
 Copyright stays with Charles Bonetti and ASV Labs. You may install the official disk image on computers you own, for your own use. You may not redistribute Booth, modify it, or take the credit for it. Read [LICENSE](LICENSE).
 
-yt-dlp 2026.08.19 is bundled as the audio resolver and keeps the Unlicense. That license applies to yt-dlp only. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Booth bundles yt-dlp (The Unlicense) and QuickJS-NG (MIT) as its audio resolver. Those licenses apply to those programs only. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Release notes
 
