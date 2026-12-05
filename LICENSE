@@ -1,0 +1,19 @@
+Copyright (c) 2026 Charles Bonetti, ASV Labs. All rights reserved.
+
+Booth is the work of Charles Bonetti, published by ASV Labs. This
+repository makes the official Mac disk image and these notes public.
+It does not grant the MIT License or any other open-source license.
+Credit for Booth stays with Charles Bonetti and ASV Labs.
+
+You may download the official Booth disk image from the releases of
+https://github.com/ASV-Labs/booth and install that unmodified image
+on computers you own, for your own use.
+
+You may not copy, redistribute, sell, sublicense, or modify Booth.
+You may not remove the copyright notice or the credit to Charles
+Bonetti and ASV Labs, or present Booth as someone else's work.
+
+The bundled yt-dlp program is third-party software and keeps its own
+license. See THIRD_PARTY_NOTICES.md.
+
+Booth is provided as is, without warranty of any kind.
