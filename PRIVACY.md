@@ -1,25 +1,29 @@
 # Privacy
 
-Booth plays your own YouTube and YouTube Music library on your Mac.
+Booth plays your own YouTube and YouTube Music library on your Mac. It has no server of its own. Nothing Booth does goes to ASV Labs.
 
-## On this Mac
+## Signing in
 
-- Sign-in sessions stay in the Keychain. Booth can save an account you sign into inside the app. It can also read a YouTube login already in Chrome, Brave, Edge, or Arc. macOS asks before Booth reads that browser.
-- Playback state, queue, and widget position are stored under `~/Library/Application Support/Booth/`.
-- Booth does not keep a browser window open while music plays.
-- The last version Booth notified you about is stored in preferences on this Mac, so the same release does not notify twice.
+There are two ways to add an account.
+
+- **Sign in inside Booth.** You sign in on Google's own page in a Booth window. When the sign-in finishes, Booth saves the session and closes the page.
+- **Use a browser that is already signed in.** Booth can read the YouTube login from Chrome, Brave, Edge, or Arc. macOS asks you before Booth may unlock that browser's cookie key. Booth copies the browser's cookie file to a temporary folder, reads only the cookies for `youtube.com` and `google.com` (YouTube's sign-in uses Google cookies), and deletes the copy right away. Booth does not read other sites' cookies, passwords, history, or bookmarks.
+
+## What stays on this Mac
+
+- **Keychain:** the session cookies for each account you add. Remove an account in Settings and its Keychain entry is deleted.
+- **`~/Library/Application Support/Booth/`:** the account list (name, the YouTube client settings Booth needs to make requests, no cookies), the queue, volume, shuffle, repeat, and the widget position.
+- **Preferences:** the last release Booth notified you about, so the same release does not notify twice.
+
+Booth does not keep a browser window open while music plays, and it does not save songs as files.
 
 ## On the network
 
-Playback asks YouTube and YouTube Music (`youtube.com` and `music.youtube.com`) for your library and for an audio stream. yt-dlp, which Booth ships as its audio resolver, talks to the same services. YouTube receives the normal request metadata for those calls, including the session you saved.
+- **YouTube and YouTube Music** (`youtube.com`, `music.youtube.com`, and the Google video servers they send audio from). Booth asks them for your library and for an audio stream, with your saved session. YouTube receives the normal request details for those calls.
+- **Audio resolver.** Booth ships yt-dlp and QuickJS inside the app. They run on this Mac and talk only to YouTube. For a song that needs your account, Booth hands yt-dlp your session in a temporary file that only your user can read, and deletes it when the request ends. Booth does not download code at play time.
+- **Update check.** On launch, and every six hours, Booth asks `https://api.github.com/repos/ASV-Labs/booth/releases/latest` whether a newer public release exists. The request uses HTTPS and sends the app name and installed version as the User-Agent. It does not include an account, a cookie, a library title, or a playback history.
 
-## Updates
-
-On launch, and every six hours, Booth 1.0.1 asks `https://api.github.com/repos/ASV-Labs/booth/releases/latest` whether a newer public release exists. The request uses HTTPS. The User-Agent is the app name and the installed version. The request does not include an account, a cookie, a library title, or a playback history.
-
-If the published release is newer, Booth posts one notification. Opening that notification, or choosing Download, opens that release's page on `github.com`. Booth does not download the disk image and does not replace the installed app.
-
-A failed check stays quiet unless you choose **Check for Updates**.
+If a newer release exists, Booth posts one notification. Opening it, or choosing **Download**, opens that release's page on `github.com`. Booth does not download or install the update itself. A failed check stays quiet unless you choose **Check for Updates**.
 
 ## What this repository does not include
 

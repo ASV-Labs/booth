@@ -1,0 +1,16 @@
+name: Security contact request
+description: Ask for a private way to report a security problem. Put no details here.
+title: "Security contact request"
+labels: [security]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not describe the problem here. A maintainer will reply with a private way to send the report.
+  - type: checkboxes
+    id: no-details
+    attributes:
+      label: Confirm
+      options:
+        - label: This issue contains no details of the security problem.
+          required: true

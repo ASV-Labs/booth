@@ -1,14 +1,14 @@
 # Third-party notices
 
-Booth 1.0.0 includes one third-party program. Everything else in the Booth app is copyright Charles Bonetti and ASV Labs. See [LICENSE](LICENSE).
+Booth includes two third-party programs. Everything else in the Booth app is copyright Charles Bonetti and ASV Labs. See [LICENSE](LICENSE).
 
-## yt-dlp 2026.08.19
+The licenses below apply only to those programs. They do not apply to Booth.
+
+## yt-dlp 2026.11.23
 
 - Project: https://github.com/yt-dlp/yt-dlp
 - What Booth uses it for: resolving an audio stream for a song you play
 - License: The Unlicense
-
-The Unlicense applies only to yt-dlp. It does not apply to Booth.
 
 ```
 This is free and unencumbered software released into the public domain.
@@ -35,4 +35,37 @@ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 
 For more information, please refer to <https://unlicense.org>
+```
+
+## QuickJS-NG v0.18.0
+
+- Project: https://github.com/quickjs-ng/quickjs
+- What Booth uses it for: running the small script YouTube requires before it serves audio, so playback does not depend on Node or anything else installed on your Mac
+- License: MIT
+
+```
+The MIT License (MIT)
+ 
+Copyright (c) 2017-2026 Fabrice Bellard
+Copyright (c) 2017-2024 Charlie Gordon
+Copyright (c) 2023-2026 Ben Noordhuis
+Copyright (c) 2023-2026 Saúl Ibarra Corretgé
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
 ```
