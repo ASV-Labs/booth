@@ -30,10 +30,18 @@
 Built by Charles Bonetti. Published by ASV Labs. Signed with Developer ID, notarized by Apple, and stapled so Gatekeeper accepts it.
 
 <p align="center">
-  <img src="docs/images/widget.png" alt="Booth desktop widget, with playback controls and a progress bar">
+  <img src="docs/images/library.png" width="860" alt="The Booth library window playing a playlist">
 </p>
 
-<p align="center"><sub>The desktop widget, from the real app.</sub></p>
+<p align="center">
+  <img src="docs/images/widget.png" width="580" alt="The compact desktop widget, with volume, transport, scrub, repeat, library and shrink controls">
+</p>
+
+<p align="center">
+  <img src="docs/images/settings.png" width="520" alt="Booth Settings: widget style, update check, and accounts">
+</p>
+
+<p align="center"><sub>Screenshots of the real app, Booth 1.0.2.</sub></p>
 
 ## What it does
 
@@ -41,7 +49,7 @@ Built by Charles Bonetti. Published by ASV Labs. Signed with Developer ID, notar
 |---|---|
 | **Sign in once** | YouTube or YouTube Music inside Booth, or a login already in Chrome, Brave, Edge, or Arc. macOS asks before Booth reads that browser. |
 | **Your library** | Songs, playlists, and albums from that account. |
-| **Two places to play** | The Booth window, and a desktop widget you can show, hide, and resize. The sign-in page closes after the account is saved. |
+| **Two places to play** | The Booth window, and a desktop widget in three sizes: Small, Compact, and Card. Switch with the widget's buttons, its right-click menu, or Settings. |
 | **The usual controls** | Play, skip, volume, shuffle, and repeat. The Mac media keys and Control Center drive the same player. |
 | **Stays on this Mac** | Queue, volume, shuffle, repeat, and the widget position are saved on this computer. |
 
