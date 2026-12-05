@@ -1,7 +1,7 @@
 # Security
 
-Report security problems privately through [GitHub's private vulnerability reporting](https://github.com/ASV-Labs/booth/security/advisories/new). Do not open a public issue.
+Do not post security details in a public issue.
 
-Include the Booth version, the macOS version, and the steps that show the problem. Do not include cookies, account files, or library exports.
+To report a security problem, open an issue titled **Security contact request** with no details in it. A maintainer will reply with a private way to send the report.
 
 Only the latest release is supported. Install it from [Releases](https://github.com/ASV-Labs/booth/releases/latest) and check the digest in [CHECKSUMS.txt](CHECKSUMS.txt).
