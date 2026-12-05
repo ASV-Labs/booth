@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in Booth does not work.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste cookies, account exports, Keychain items, or library files. Booth never needs them in an issue.
+  - type: input
+    id: booth-version
+    attributes:
+      label: Booth version
+      description: Booth menu, then About Booth.
+      placeholder: "1.0.1"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: "15.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: sign-in
+    attributes:
+      label: How you signed in
+      options:
+        - Inside Booth
+        - Chrome
+        - Brave
+        - Edge
+        - Arc
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what Booth did instead. Include the exact error text if Booth showed one.
+    validations:
+      required: true
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: Privacy check
+      options:
+        - label: This issue contains no cookies, account files, or library exports.
+          required: true

@@ -1,6 +1,6 @@
 # Third-party notices
 
-Booth 1.0.0 includes one third-party program. Everything else in the Booth app is copyright Charles Bonetti and ASV Labs. See [LICENSE](LICENSE).
+Booth includes one third-party program. Everything else in the Booth app is copyright Charles Bonetti and ASV Labs. See [LICENSE](LICENSE).
 
 ## yt-dlp 2026.08.19
 

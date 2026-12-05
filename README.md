@@ -75,7 +75,7 @@ Open the release page, download the next disk image, and drag it to Applications
 
 Sessions stay in the Keychain. Library and playback requests go to YouTube and YouTube Music. The update check goes to the public GitHub releases API. Details are in [PRIVACY.md](PRIVACY.md).
 
-Do not open an issue that includes cookies, an account export, or a library file.
+Do not open an issue that includes cookies, an account export, or a library file. Report security problems privately, as described in [SECURITY.md](SECURITY.md).
 
 ## Credit
 
