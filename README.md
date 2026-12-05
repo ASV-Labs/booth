@@ -34,7 +34,11 @@ Built by Charles Bonetti. Published by ASV Labs. Signed with Developer ID, notar
 </p>
 
 <p align="center">
-  <img src="docs/images/widget.png" width="580" alt="The compact desktop widget, with volume, transport, scrub, repeat, library and shrink controls">
+  <img src="docs/images/widget.png" width="580" alt="The compact desktop widget, with volume, transport, scrub, repeat, library, expand and shrink controls">
+</p>
+
+<p align="center">
+  <img src="docs/images/widget-card.png" width="640" alt="The card desktop widget, with artwork, large transport buttons, scrub bar, library and shrink controls">
 </p>
 
 <p align="center">
