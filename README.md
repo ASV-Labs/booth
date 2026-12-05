@@ -18,9 +18,9 @@ Built by Charles Bonetti. Published by ASV Labs.
    ```
 
 3. Open the disk image and drag **Booth** to **Applications**.
-4. This build is signed with Developer ID Application: CHARLES B BONETTI (6KZQK3A2B3). It is not notarized, so a normal double-click can be blocked. Control-click **Booth**, choose **Open**, then choose **Open**. Leave Gatekeeper on. If macOS still blocks it, allow Booth in **System Settings → Privacy & Security**.
+4. Open **Booth**. This build is signed with Developer ID Application: CHARLES B BONETTI (6KZQK3A2B3), notarized by Apple, and stapled. Gatekeeper accepts it. Leave Gatekeeper on.
 
-The app inside the disk image verifies as that Developer ID signature. This Mac did not have the signing key available, so the disk image file itself is not separately signed and the app is not notarized.
+The disk image and the app inside it both verify as Notarized Developer ID. The app is signed with the hardened runtime.
 
 ## What Booth does
 

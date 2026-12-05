@@ -1,1 +1,1 @@
-31b63fbf431a6fced0ae9cf92e629100babec47ad730ef4ee44e2c5bfe0ea2ba  Booth-1.0.0-arm64.dmg
+f9c4036201d9369565a253e8c07e210baf3b3b7b8aab6188c0a10ed8809732f8  Booth-1.0.0-arm64.dmg
